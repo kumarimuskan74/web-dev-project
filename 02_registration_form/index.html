@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Student Registration Form</h1>
+        <form>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter phone number">
+
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob">
+
+            <p class="group-title">Gender</p>
+            <label class="inline"><input type="radio" name="gender" value="Female"> Female</label>
+            <label class="inline"><input type="radio" name="gender" value="Male"> Male</label>
+            <label class="inline"><input type="radio" name="gender" value="Other"> Other</label>
+
+            <label for="course">Choose Course</label>
+            <select id="course" name="course">
+                <option value="">-- Select a course --</option>
+                <option>Computer Science and Engineering</option>
+                <option>Information Technology</option>
+                <option>Electronics and Communication</option>
+            </select>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <h2>Registered Students (Sample Data)</h2>
+        <table>
+            <thead>
+                <tr><th>Name</th><th>Roll Number</th><th>Course</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Aarav Sharma</td><td>101</td><td>CSE</td></tr>
+                <tr><td>Ananya Verma</td><td>102</td><td>IT</td></tr>
+                <tr><td>Rohan Patel</td><td>103</td><td>ECE</td></tr>
+            </tbody>
+        </table>
+        <p class="note">This is a demonstration form. It does not store submitted information.</p>
+    </main>
+</body>
+</html>
